@@ -1,5 +1,5 @@
-local FLAG_URL = "https://raw.githubusercontent.com/ngotzume123/PhuQuyDev/refs/heads/main/BaoTriSever"
-local SCRIPT_URL = "https://raw.githubusercontent.com/ngotzume123/PhuQuyDev/refs/heads/main/Resource/Maintenance.lua"
+local FLAG_URL = "https://raw.githubusercontent.com/PhuQuyDev/PhuQuyDev/refs/heads/main/BaoTriSever"
+local SCRIPT_URL = "https://raw.githubusercontent.com/PhuQuyDev/PhuQuyDev/refs/heads/main/Resource/Maintenance.lua"
 
 local ok, flag = pcall(function()
     return game:HttpGet(FLAG_URL .. "?t=" .. os.time())
@@ -75,7 +75,7 @@ local CONFIG = {
     MaxCarIntroWait = 12.5,    -- never hold the game's script forever for a preview
     DetailedCarShowSeconds = 1.5,
     Effects = "High",         -- High by default; only visual effects may adapt
-    DiscordInvite = "https://discord.gg/CTw5tYc6RG",       -- e.g. "https://discord.gg/YOUR_INVITE"
+    DiscordInvite = "",       -- e.g. "https://discord.gg/YOUR_INVITE"
     MobileMemoryLowMb = 2750,   -- conservative client usage heuristics, not device RAM measurements
     MobileMemorySafeMb = 3400,
     MemoryGrowthLimitMb = 150,
@@ -372,7 +372,7 @@ local gui = new("ScreenGui", {
 }, playerGui)
 gui:SetAttribute("PhuQuyDevLoader", true)
 gui:SetAttribute("Busy", true)
-gui:SetAttribute("CarAttribution", "2025_bugatti_bolide by 007 (https://sketchfab.com/tangwang920). Source: https://sketchfab.com/3d-models/2025-bugatti-bolide-a1e17e9040864c16b469bc76ea615c5d. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Modified: simplified geometry and rims, packed texture atlas, opaque cockpit, rescaled and embedded.")
+gui:SetAttribute("")
 
 local root = frame(gui, P.black, 0, 1)
 root.Size = UDim2.fromScale(1, 1)
